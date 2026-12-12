@@ -1166,18 +1166,83 @@ body{margin:0;background:#f1eee6}html{scroll-behavior:smooth}.blob-cursor{width:
 @media (prefers-reduced-motion: reduce) {
   .hero-summary .liquid-toggle, .blb-goo { display: none; }
 }
+
+.experience {
+  position: relative;
+  margin-top: -28px;
+  padding: clamp(48px, 8vw, 110px) var(--kf-gutter);
+  border-radius: 30px 30px 0 0;
+  background: radial-gradient(ellipse at 95% 0, #d4ff3f80, transparent 46%), #f1eee6;
+  scroll-margin-top: 70px;
+}
+.experience-list {
+  display: grid;
+  gap: 16px;
+  margin: clamp(24px, 4vw, 48px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.experience-role {
+  display: grid;
+  grid-template-columns: minmax(148px, 1fr) 3fr;
+  gap: 18px 32px;
+  padding: clamp(22px, 4vw, 44px);
+  border: 1px solid #12121129;
+  border-radius: 22px;
+  background: #ffffff60;
+  backdrop-filter: blur(12px);
+}
+.experience-dates { font: 500 13px/1.5 var(--kf-mono); }
+.experience-role h3 { font-size: clamp(24px, 4vw, 46px); line-height: 1.05; letter-spacing: -.04em; }
+.experience-role .experience-company { margin-top: 8px; font-weight: 700; }
+.experience-role ul { margin-top: 14px; padding-inline-start: 1.2em; list-style: disc; }
+.experience-role li + li { margin-top: 5px; }
+@media (max-width: 600px) {
+  .experience-role { grid-template-columns: 1fr; gap: 10px; }
+}
 </style></head><body>
 <main class="kinetic-folio kf-js blob-cursor is-on">
-<a class="kf-skip" href="#work">Skip to projects</a>
-<header class="kf-header"><div class="kf-bar"><a class="kf-logo" href="#home"><span class="kf-logo-mark" aria-hidden="true">AC</span><span class="kf-logo-name">Amit Chouhan</span></a><nav class="kf-nav" id="navigation" aria-label="Main"><ul class="kf-nav-list"><li><a class="kf-nav-link" href="#work">Projects</a></li><li><a class="kf-nav-link" href="#about">About</a></li><li><a class="kf-nav-link" href="#contact">Contact</a></li></ul></nav><a class="kf-cta" href="#contact">Let's talk ↗</a><button class="kf-burger" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button></div></header>
+<a class="kf-skip" href="#projects">Skip to projects</a>
+<header class="kf-header"><div class="kf-bar"><a class="kf-logo" href="#home"><span class="kf-logo-mark" aria-hidden="true">AC</span><span class="kf-logo-name">Amit Chouhan</span></a><nav class="kf-nav" id="navigation" aria-label="Main"><ul class="kf-nav-list"><li><a class="kf-nav-link" href="#projects">Projects</a></li><li><a class="kf-nav-link" href="#work">Work</a></li><li><a class="kf-nav-link" href="#about">About</a></li><li><a class="kf-nav-link" href="#contact">Contact</a></li></ul></nav><a class="kf-cta" href="#contact">Let's talk ↗</a><button class="kf-burger" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button></div></header>
 <section class="kf-hero blb-stage" id="home" aria-labelledby="name">
-<div class="kf-hero-top"><p class="kf-label">Personal portfolio</p><p class="kf-hero-role">IT systems specialist<br>&amp; software developer</p><p class="kf-hero-place">Ludhiana, India<br><span class="kf-clock">IST</span> local time</p><a class="jump" href="#work" aria-label="Explore projects">↘</a></div>
+<div class="kf-hero-top"><p class="kf-label">Personal portfolio</p><p class="kf-hero-role">IT systems specialist<br>&amp; software developer</p><p class="kf-hero-place">Ludhiana, India<br><span class="kf-clock">IST</span> local time</p><a class="jump" href="#projects" aria-label="Explore projects">↘</a></div>
 <div class="kf-name-wrap"><h1 class="kf-name" id="name" aria-label="Amit Chouhan"><span class="kf-name-line kf-kinetic" data-kf-origin="bottom" aria-hidden="true">Amit<span class="kf-reel"><i class="kf-reel-glow"></i><i class="lens"></i></span></span><span class="kf-name-line kf-kinetic" data-kf-origin="bottom" aria-hidden="true">Chouhan</span></h1></div>
-<div class="hero-summary"><p>I build software for the people who use it every day, from payroll and sales tools to the systems behind them.</p><a class="kf-scroll" href="#work"><span class="kf-scroll-ico"></span>Explore projects</a><button class="blb-toggle liquid-toggle" type="button" aria-pressed="true">Liquid cursor <span class="blb-switch" aria-hidden="true"><span class="blb-knob"></span></span></button></div>
+<div class="hero-summary"><p>I build software for the people who use it every day, from payroll and sales tools to the systems behind them.</p><a class="kf-scroll" href="#projects"><span class="kf-scroll-ico"></span>Explore projects</a><button class="blb-toggle liquid-toggle" type="button" aria-pressed="true">Liquid cursor <span class="blb-switch" aria-hidden="true"><span class="blb-knob"></span></span></button></div>
 <div class="blb-goo" aria-hidden="true"><span class="blb-blob blb-lead"></span></div><p class="blb-sr" role="status"></p>
 <svg class="blb-defs" width="0" height="0" aria-hidden="true"><filter id="goo" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="8"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 26 -11"/></filter></svg>
 </section>
-<section id="work" class="kf-work" aria-labelledby="work-title"><div class="project-shell"><h2 class="kf-h2" id="work-title">Projects</h2><div class="release-grid"><article class="release release-1"><a class="release-art" href="https://stkui.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Stock UI"><div class="mock"><strong>Stock UI</strong><div><span>Components</span><span>Playground</span><span>Code editor</span></div></div></a><div class="release-copy"><p class="kf-label">Component library</p><h3>Stock UI</h3><p>Animated HTML, CSS and JavaScript components with live editing, interactive controls and copyable code.</p><div class="links"><a href="https://stkui.vercel.app" target="_blank" rel="noopener noreferrer">Live site ↗</a><a href="https://github.com/martial-amit/Stock" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article><article class="release release-2"><a class="release-art" href="https://vidiyasetu.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Vidiya Setu"><div class="mock"><strong>Vidiya Setu</strong><div><span>Attendance</span><span>Fees</span><span>Homework</span><span>Results</span></div></div></a><div class="release-copy"><p class="kf-label">School management</p><h3>Vidiya Setu</h3><p>A school management platform for attendance, fees, homework and results, with WhatsApp workflows.</p><div class="links"><a href="https://vidiyasetu.vercel.app" target="_blank" rel="noopener noreferrer">Live site ↗</a><a href="https://github.com/martial-amit/vidiyasetu" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article></div><h3 class="internal-title">Internal tools</h3><ol class="deck"><li class="skc-item" style="--i:0"><article class="skc-card skc-c1" tabindex="0"><div class="skc-copy"><p class="kf-label">HRMS / Time tracking</p><h3>WorkMeter</h3><p>Attendance, leave and payroll reporting.</p></div><div class="glass-mini"><strong>WorkMeter</strong><ul><li>Attendance register</li><li>Leave requests</li><li>Payroll reports</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:1"><article class="skc-card skc-c2" tabindex="0"><div class="skc-copy"><p class="kf-label">Ad performance</p><h3>BROAS Dashboard</h3><p>Campaign spending and profit across ad accounts.</p></div><div class="glass-mini"><strong>BROAS Dashboard</strong><ul><li>Campaign performance</li><li>Ad spend</li><li>Profit &amp; loss</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:2"><article class="skc-card skc-c3" tabindex="0"><div class="skc-copy"><p class="kf-label">Sales operations</p><h3>FlowUp CRM</h3><p>Sales pipelines, team tasks and internal chat.</p></div><div class="glass-mini"><strong>FlowUp CRM</strong><ul><li>Pipelines</li><li>Tasks</li><li>Internal chat</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:3"><article class="skc-card skc-c4" tabindex="0"><div class="skc-copy"><p class="kf-label">Internal help desk</p><h3>IT Ticketing System</h3><p>Ticket assignment, priority and SLA tracking.</p></div><div class="glass-mini"><strong>IT Ticketing System</strong><ul><li>Create a ticket</li><li>Assign</li><li>Resolve</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:4"><article class="skc-card skc-c5" tabindex="0"><div class="skc-copy"><p class="kf-label">IT administration</p><h3>TechOps</h3><p>Subscription renewals, costs and password management.</p></div><div class="glass-mini"><strong>TechOps</strong><ul><li>Renewal dates</li><li>Owners</li><li>Costs</li></ul></div><span class="skc-shade"></span></article></li></ol></div></section>
+<section id="projects" class="kf-work" aria-labelledby="projects-title"><div class="project-shell"><h2 class="kf-h2" id="projects-title">Projects</h2><div class="release-grid"><article class="release release-1"><a class="release-art" href="https://stkui.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Stock UI"><div class="mock"><strong>Stock UI</strong><div><span>Components</span><span>Playground</span><span>Code editor</span></div></div></a><div class="release-copy"><p class="kf-label">Component library</p><h3>Stock UI</h3><p>Animated HTML, CSS and JavaScript components with live editing, interactive controls and copyable code.</p><div class="links"><a href="https://stkui.vercel.app" target="_blank" rel="noopener noreferrer">Live site ↗</a><a href="https://github.com/martial-amit/Stock" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article><article class="release release-2"><a class="release-art" href="https://vidiyasetu.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Vidiya Setu"><div class="mock"><strong>Vidiya Setu</strong><div><span>Attendance</span><span>Fees</span><span>Homework</span><span>Results</span></div></div></a><div class="release-copy"><p class="kf-label">School management</p><h3>Vidiya Setu</h3><p>A school management platform for attendance, fees, homework and results, with WhatsApp workflows.</p><div class="links"><a href="https://vidiyasetu.vercel.app" target="_blank" rel="noopener noreferrer">Live site ↗</a><a href="https://github.com/martial-amit/vidiyasetu" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article></div><h3 class="internal-title">Internal tools</h3><ol class="deck"><li class="skc-item" style="--i:0"><article class="skc-card skc-c1" tabindex="0"><div class="skc-copy"><p class="kf-label">HRMS / Time tracking</p><h3>WorkMeter</h3><p>Attendance, leave and payroll reporting.</p></div><div class="glass-mini"><strong>WorkMeter</strong><ul><li>Attendance register</li><li>Leave requests</li><li>Payroll reports</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:1"><article class="skc-card skc-c2" tabindex="0"><div class="skc-copy"><p class="kf-label">Ad performance</p><h3>BROAS Dashboard</h3><p>Campaign spending and profit across ad accounts.</p></div><div class="glass-mini"><strong>BROAS Dashboard</strong><ul><li>Campaign performance</li><li>Ad spend</li><li>Profit &amp; loss</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:2"><article class="skc-card skc-c3" tabindex="0"><div class="skc-copy"><p class="kf-label">Sales operations</p><h3>FlowUp CRM</h3><p>Sales pipelines, team tasks and internal chat.</p></div><div class="glass-mini"><strong>FlowUp CRM</strong><ul><li>Pipelines</li><li>Tasks</li><li>Internal chat</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:3"><article class="skc-card skc-c4" tabindex="0"><div class="skc-copy"><p class="kf-label">Internal help desk</p><h3>IT Ticketing System</h3><p>Ticket assignment, priority and SLA tracking.</p></div><div class="glass-mini"><strong>IT Ticketing System</strong><ul><li>Create a ticket</li><li>Assign</li><li>Resolve</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:4"><article class="skc-card skc-c5" tabindex="0"><div class="skc-copy"><p class="kf-label">IT administration</p><h3>TechOps</h3><p>Subscription renewals, costs and password management.</p></div><div class="glass-mini"><strong>TechOps</strong><ul><li>Renewal dates</li><li>Owners</li><li>Costs</li></ul></div><span class="skc-shade"></span></article></li></ol></div></section>
+<section class="experience" id="work" aria-labelledby="work-title">
+  <div class="project-shell">
+    <h2 class="kf-h2" id="work-title">Work</h2>
+    <ol class="experience-list" aria-label="Professional experience">
+      <li class="experience-role">
+        <p class="experience-dates"><time datetime="2026-01">Jan 2026</time> – Present</p>
+        <div>
+          <h3>IT Systems &amp; Operations Specialist</h3>
+          <p class="experience-company">Samvestor Marketing Private Limited</p>
+          <ul>
+            <li>Built CRM and HR tools, dashboards, websites, and web and mobile apps.</li>
+            <li>Managed on-premises and cloud servers, office networks, VPNs, and wireless access points.</li>
+            <li>Administered Active Directory, role-based access, NAS storage, and automated backups.</li>
+          </ul>
+        </div>
+      </li>
+      <li class="experience-role">
+        <p class="experience-dates"><time datetime="2024-07">Jul 2024</time> – <time datetime="2025-12">Dec 2025</time></p>
+        <div>
+          <h3>IT Support Specialist</h3>
+          <p class="experience-company">Bharat Financial Inclusion Limited</p>
+          <ul>
+            <li>Set up and standardized Windows and Linux across branch computers.</li>
+            <li>Troubleshot hardware, software, and network issues for more than 50 users.</li>
+            <li>Configured branch switches, routers, and wireless access points, and maintained printers and scanners.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
 <section class="about" id="about"><h2>Behind the systems<span>.</span></h2><p>I’m Amit, a CCNA-certified IT systems specialist and software developer in Ludhiana. My work spans IT support at Bharat Financial Inclusion and systems and operations at Samvestor Marketing.</p></section>
 <footer id="contact"><a class="contact" href="mailto:martialamit5@gmail.com">Let’s talk <span>↗</span></a><div><a href="mailto:martialamit5@gmail.com">martialamit5@gmail.com</a><a href="https://github.com/martial-amit">GitHub ↗</a><a href="https://www.linkedin.com/in/martialamit">LinkedIn ↗</a></div></footer>
 <a class="whatsapp-chat" href="https://wa.me/919815446728?text=Hi%20Amit%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
