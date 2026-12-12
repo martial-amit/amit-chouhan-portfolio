@@ -938,7 +938,7 @@ a:hover > .kf-roll > span + span, a:focus-visible > .kf-roll > span + span { tra
   border-radius: clamp(18px, 3vw, 30px);
   container-type: inline-size;
   color: var(--blb-ink);
-  touch-action: pan-y;
+  touch-action: pan-y pinch-zoom;
   outline: none;
   background:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='4'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E"),
@@ -1124,10 +1124,10 @@ a:hover > .kf-roll > span + span, a:focus-visible > .kf-roll > span + span { tra
   .blb-knob, .blb-cta { transition: none; }
 }
 body{margin:0;background:#f1eee6}html{scroll-behavior:smooth}.blob-cursor{width:100%}.kinetic-folio::after{z-index:8}.kf-hero.blb-stage{container-type:normal;min-height:calc(100svh - 70px);background:#f1eee6;color:#121211;border-radius:0;box-shadow:none;overflow:clip}.kf-hero::before{inset:0}.kf-hero .kf-name-wrap{margin-top:clamp(22px,4vw,58px)}.kf-name-line .kf-reel{width:.9em}.lens{position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(90deg,transparent 0 6%,#fff6 7%,#12122540 8%)}.jump{width:52px;height:52px;display:grid;place-items:center;border-radius:50%;background:#121211;color:#d4ff3f;font-size:26px}.hero-summary{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid;margin-top:34px;padding-top:16px}.hero-summary p{max-width:42ch}.hero-summary .liquid-toggle{position:static;background:#121211;color:#f1eee6;white-space:nowrap}.blb-goo{opacity:0}.kf-hero.cursor-seen:hover .blb-goo{opacity:1}.blob-cursor.is-on .blb-stage,.blob-cursor.is-on .blb-stage a,.blob-cursor.is-on .blb-stage button{cursor:auto}.blob-cursor.is-on .blb-stage a,.blob-cursor.is-on .blb-stage button{cursor:pointer}.blob-cursor.is-on .cursor-seen .kf-name-wrap{cursor:none}
-.project-shell{max-width:1240px;margin:auto}.kf-work .kf-h2{margin-bottom:36px}.release-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.release{border:1px solid #ffffff29;border-radius:24px;background:#ffffff0a;overflow:hidden}.release-1{--tone:#ad93ff;--tone-dark:#4931b8}.release-2{--tone:#ebe2a0;--tone-dark:#c3ef57}.release-3{--tone:#ffb58c;--tone-dark:#ef664a}.release-4{--tone:#a8baff;--tone-dark:#5364d7}.release-art{display:grid;place-items:center;min-height:220px;padding:28px;background:radial-gradient(ellipse at 74% 10%,#fff6,transparent 62%),linear-gradient(145deg,var(--tone),var(--tone-dark));overflow:hidden;color:#121211}.mock{width:min(85%,360px);padding:18px;border-radius:17px;border:1px solid #fff9;background:#f1eee6b0;backdrop-filter:blur(12px);box-shadow:0 24px 40px #12121133;transform:rotate(-3deg);transition:transform .35s cubic-bezier(.2,.85,.3,1)}.release-art:hover .mock,.release-art:focus-visible .mock{transform:rotate(0) scale(1.075)}.mock strong{display:block;border-bottom:1px solid #12121133;padding-bottom:12px}.mock div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.mock div span{padding:8px;border-radius:7px;background:#fff8;font-size:13px}.release-copy{padding:22px}.release-copy .kf-label{color:#d4ff3f}.release-copy h3{font-size:clamp(28px,4vw,48px);line-height:1.05;margin:7px 0 10px}.release-copy p:not(.kf-label){color:#e1ddd4}.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.links a{border:1px solid #fff6;border-radius:999px;padding:7px 13px}.links a:hover{background:#d4ff3f;color:#121211}
+.project-shell{max-width:1240px;margin:auto}.kf-work .kf-h2{margin-bottom:36px}.release-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.release{border:1px solid #ffffff29;border-radius:24px;background:#ffffff0a;overflow:hidden}.release-1{--tone:#ad93ff;--tone-dark:#4931b8}.release-2{--tone:#ebe2a0;--tone-dark:#c3ef57}.release-art{display:grid;place-items:center;min-height:220px;padding:28px;background:radial-gradient(ellipse at 74% 10%,#fff6,transparent 62%),linear-gradient(145deg,var(--tone),var(--tone-dark));overflow:hidden;color:#121211}.mock{width:min(85%,360px);padding:18px;border-radius:17px;border:1px solid #fff9;background:#f1eee6b0;backdrop-filter:blur(12px);box-shadow:0 24px 40px #12121133;transform:rotate(-3deg);transition:transform .35s cubic-bezier(.2,.85,.3,1)}.release-art:hover .mock,.release-art:focus-visible .mock{transform:rotate(0) scale(1.075)}.mock strong{display:block;border-bottom:1px solid #12121133;padding-bottom:12px}.mock div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.mock div span{padding:8px;border-radius:7px;background:#fff8;font-size:13px}.release-copy{padding:22px}.release-copy .kf-label{color:#d4ff3f}.release-copy h3{font-size:clamp(28px,4vw,48px);line-height:1.05;margin:7px 0 10px}.release-copy p:not(.kf-label){color:#e1ddd4}.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.links a{border:1px solid #fff6;border-radius:999px;padding:7px 13px}.links a:hover{background:#d4ff3f;color:#121211}
 .internal-title{font-size:clamp(38px,6vw,76px);letter-spacing:-.045em;margin:55px 0 22px}.deck{padding:0;list-style:none}.deck .skc-item{top:calc(75px + var(--i)*11px);height:auto;min-height:315px;margin-bottom:38px}.deck .skc-card{display:grid;grid-template-columns:1.05fr .95fr;grid-template-rows:auto;align-items:center;padding:clamp(22px,4vw,55px);gap:24px;min-height:315px}.deck .skc-copy{grid-row:1;padding:0;text-align:left}.deck h3{font:800 clamp(30px,5.4vw,78px)/.95 var(--kf-display);letter-spacing:-.05em}.deck .kf-label{color:inherit}.glass-mini{padding:20px;color:#121211;background:#ffffffd5;backdrop-filter:blur(12px);border:1px solid #fff8;border-radius:18px;opacity:0;transform:translateY(10px);transition:opacity .22s,transform .25s}.glass-mini ul{margin-top:9px}.glass-mini li{border-top:1px solid #1212112a;padding:5px}.skc-card:hover .glass-mini,.skc-card:focus .glass-mini{opacity:1;transform:none}
 .about,footer{position:relative;border-radius:30px 30px 0 0;margin-top:-28px;padding:clamp(45px,8vw,115px) var(--kf-gutter)}.about{background:#2d3bff;color:#fff;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px}.about h2,.contact{font:800 clamp(42px,8vw,120px)/.95 var(--kf-display);letter-spacing:-.05em}.about h2 span{color:#d4ff3f}.about p{font-size:clamp(18px,2.4vw,30px)}footer{background:#d4ff3f}.contact{display:flex;justify-content:space-between}.kinetic-folio footer div{display:flex;flex-wrap:wrap;gap:16px;margin-top:24px;border-top:1px solid;padding-top:18px}
-@media(max-width:650px){.kf-hero.blb-stage{min-height:0}.kf-hero-top .jump{grid-column:2;grid-row:1 / span 3;align-self:center}.hero-summary{flex-wrap:wrap;margin-top:24px}.kf-hero .kf-name-wrap{margin-top:32px}.release-grid{grid-template-columns:1fr}.release-art{min-height:190px;padding:18px}.deck .skc-card{grid-template-columns:1fr;min-height:0}.deck .skc-item{min-height:0;top:calc(65px + var(--i)*5px);margin-bottom:22px}.glass-mini{opacity:1;transform:none}.about{grid-template-columns:1fr;gap:15px}.kf-hero-role,.kf-hero-place{font-size:12px}}@media(hover:none),(prefers-reduced-motion:reduce){.hero-summary .liquid-toggle,.blb-goo{display:none}.glass-mini{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.deck .skc-item{position:relative;top:auto}}
+@media(max-width:650px){.kf-hero.blb-stage{min-height:0}.kf-hero-top .jump{grid-column:2;grid-row:1 / span 3;align-self:center}.hero-summary{flex-wrap:wrap;margin-top:24px}.kf-hero .kf-name-wrap{margin-top:32px}.release-grid{grid-template-columns:1fr}.release-art{min-height:190px;padding:18px}.deck .skc-card{grid-template-columns:1fr;min-height:0}.deck .skc-item{min-height:0;top:calc(65px + var(--i)*5px);margin-bottom:22px}.glass-mini{opacity:1;transform:none}.about{grid-template-columns:1fr;gap:15px}.kf-hero-role,.kf-hero-place{font-size:12px}}@media(hover:none),(prefers-reduced-motion:reduce){.glass-mini{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.deck .skc-item{position:relative;top:auto}}
 
 .whatsapp-chat {
   position: fixed;
@@ -1147,7 +1147,25 @@ body{margin:0;background:#f1eee6}html{scroll-behavior:smooth}.blob-cursor{width:
 }
 .kinetic-folio a.whatsapp-chat:hover { background: #121211; color: #d4ff3f; }
 .kinetic-folio footer { padding-block-end: max(92px, calc(env(safe-area-inset-bottom) + 74px)); }
-.demo-status { color: #e1ddd4; font-size: .9rem; }
+/* Keep the headline, supporting copy and controls in desktop order on narrow screens. */
+@media (max-width: 650px) {
+  .kf-hero.blb-stage { min-height: calc(100svh - 70px); }
+  .kf-hero .kf-name-wrap { margin-top: auto; padding-top: clamp(36px, 9vw, 60px); }
+  .hero-summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 14px; }
+  .hero-summary p { grid-column: 1 / -1; font-size: 16px; }
+  .hero-summary .kf-scroll { line-height: 1.25; }
+  .hero-summary .liquid-toggle { min-height: 44px; padding-inline: 12px; }
+}
+@media (max-width: 360px) {
+  .hero-summary { grid-template-columns: 1fr; }
+  .hero-summary .liquid-toggle { justify-self: start; }
+}
+@media (hover: none) {
+  .blob-cursor.is-on .kf-hero.touch-blob .blb-goo { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-summary .liquid-toggle, .blb-goo { display: none; }
+}
 </style></head><body>
 <main class="kinetic-folio kf-js blob-cursor is-on">
 <a class="kf-skip" href="#work">Skip to projects</a>
@@ -1159,7 +1177,7 @@ body{margin:0;background:#f1eee6}html{scroll-behavior:smooth}.blob-cursor{width:
 <div class="blb-goo" aria-hidden="true"><span class="blb-blob blb-lead"></span></div><p class="blb-sr" role="status"></p>
 <svg class="blb-defs" width="0" height="0" aria-hidden="true"><filter id="goo" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceGraphic" stdDeviation="8"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 26 -11"/></filter></svg>
 </section>
-<section id="work" class="kf-work" aria-labelledby="work-title"><div class="project-shell"><h2 class="kf-h2" id="work-title">Projects</h2><div class="release-grid"><article class="release release-1"><a class="release-art" href="https://stkui.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Stock UI"><div class="mock"><strong>Stock UI</strong><div><span>Components</span><span>Playground</span><span>Code editor</span></div></div></a><div class="release-copy"><p class="kf-label">Component library</p><h3>Stock UI</h3><p>Animated HTML, CSS and JavaScript components with live editing, interactive controls and copyable code.</p><div class="links"><a href="https://stkui.vercel.app" target="_blank" rel="noopener noreferrer">Live site ↗</a><a href="https://github.com/martial-amit/Stock" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article><article class="release release-2"><a class="release-art" href="https://vidiyasetu.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Vidiya Setu"><div class="mock"><strong>Vidiya Setu</strong><div><span>Attendance</span><span>Fees</span><span>Homework</span><span>Results</span></div></div></a><div class="release-copy"><p class="kf-label">School management</p><h3>Vidiya Setu</h3><p>A school management platform for attendance, fees, homework and results, with WhatsApp workflows.</p><div class="links"><a href="https://vidiyasetu.vercel.app" target="_blank" rel="noopener noreferrer">Live site ↗</a><a href="https://github.com/martial-amit/vidiyasetu" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article><article class="release release-3"><div class="release-art"><div class="mock"><strong>Purely Pockets</strong><div><span>Browse products</span><span>Shopping cart</span><span>Track orders</span></div></div></div><div class="release-copy"><p class="kf-label">E-commerce</p><h3>Purely Pockets</h3><p>A bags and travel accessories storefront with search, filters, a cart and order tracking.</p><div class="links"><span class="demo-status">Live demo unavailable</span></div></div></article></div><h3 class="internal-title">Internal tools</h3><ol class="deck"><li class="skc-item" style="--i:0"><article class="skc-card skc-c1" tabindex="0"><div class="skc-copy"><p class="kf-label">HRMS / Time tracking</p><h3>WorkMeter</h3><p>Attendance, leave and payroll reporting.</p></div><div class="glass-mini"><strong>WorkMeter</strong><ul><li>Attendance register</li><li>Leave requests</li><li>Payroll reports</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:1"><article class="skc-card skc-c2" tabindex="0"><div class="skc-copy"><p class="kf-label">Ad performance</p><h3>BROAS Dashboard</h3><p>Campaign spending and profit across ad accounts.</p></div><div class="glass-mini"><strong>BROAS Dashboard</strong><ul><li>Campaign performance</li><li>Ad spend</li><li>Profit &amp; loss</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:2"><article class="skc-card skc-c3" tabindex="0"><div class="skc-copy"><p class="kf-label">Sales operations</p><h3>FlowUp CRM</h3><p>Sales pipelines, team tasks and internal chat.</p></div><div class="glass-mini"><strong>FlowUp CRM</strong><ul><li>Pipelines</li><li>Tasks</li><li>Internal chat</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:3"><article class="skc-card skc-c4" tabindex="0"><div class="skc-copy"><p class="kf-label">Internal help desk</p><h3>IT Ticketing System</h3><p>Ticket assignment, priority and SLA tracking.</p></div><div class="glass-mini"><strong>IT Ticketing System</strong><ul><li>Create a ticket</li><li>Assign</li><li>Resolve</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:4"><article class="skc-card skc-c5" tabindex="0"><div class="skc-copy"><p class="kf-label">IT administration</p><h3>TechOps</h3><p>Subscription renewals, costs and password management.</p></div><div class="glass-mini"><strong>TechOps</strong><ul><li>Renewal dates</li><li>Owners</li><li>Costs</li></ul></div><span class="skc-shade"></span></article></li></ol></div></section>
+<section id="work" class="kf-work" aria-labelledby="work-title"><div class="project-shell"><h2 class="kf-h2" id="work-title">Projects</h2><div class="release-grid"><article class="release release-1"><a class="release-art" href="https://stkui.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Stock UI"><div class="mock"><strong>Stock UI</strong><div><span>Components</span><span>Playground</span><span>Code editor</span></div></div></a><div class="release-copy"><p class="kf-label">Component library</p><h3>Stock UI</h3><p>Animated HTML, CSS and JavaScript components with live editing, interactive controls and copyable code.</p><div class="links"><a href="https://stkui.vercel.app" target="_blank" rel="noopener noreferrer">Live site ↗</a><a href="https://github.com/martial-amit/Stock" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article><article class="release release-2"><a class="release-art" href="https://vidiyasetu.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open Vidiya Setu"><div class="mock"><strong>Vidiya Setu</strong><div><span>Attendance</span><span>Fees</span><span>Homework</span><span>Results</span></div></div></a><div class="release-copy"><p class="kf-label">School management</p><h3>Vidiya Setu</h3><p>A school management platform for attendance, fees, homework and results, with WhatsApp workflows.</p><div class="links"><a href="https://vidiyasetu.vercel.app" target="_blank" rel="noopener noreferrer">Live site ↗</a><a href="https://github.com/martial-amit/vidiyasetu" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article></div><h3 class="internal-title">Internal tools</h3><ol class="deck"><li class="skc-item" style="--i:0"><article class="skc-card skc-c1" tabindex="0"><div class="skc-copy"><p class="kf-label">HRMS / Time tracking</p><h3>WorkMeter</h3><p>Attendance, leave and payroll reporting.</p></div><div class="glass-mini"><strong>WorkMeter</strong><ul><li>Attendance register</li><li>Leave requests</li><li>Payroll reports</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:1"><article class="skc-card skc-c2" tabindex="0"><div class="skc-copy"><p class="kf-label">Ad performance</p><h3>BROAS Dashboard</h3><p>Campaign spending and profit across ad accounts.</p></div><div class="glass-mini"><strong>BROAS Dashboard</strong><ul><li>Campaign performance</li><li>Ad spend</li><li>Profit &amp; loss</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:2"><article class="skc-card skc-c3" tabindex="0"><div class="skc-copy"><p class="kf-label">Sales operations</p><h3>FlowUp CRM</h3><p>Sales pipelines, team tasks and internal chat.</p></div><div class="glass-mini"><strong>FlowUp CRM</strong><ul><li>Pipelines</li><li>Tasks</li><li>Internal chat</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:3"><article class="skc-card skc-c4" tabindex="0"><div class="skc-copy"><p class="kf-label">Internal help desk</p><h3>IT Ticketing System</h3><p>Ticket assignment, priority and SLA tracking.</p></div><div class="glass-mini"><strong>IT Ticketing System</strong><ul><li>Create a ticket</li><li>Assign</li><li>Resolve</li></ul></div><span class="skc-shade"></span></article></li><li class="skc-item" style="--i:4"><article class="skc-card skc-c5" tabindex="0"><div class="skc-copy"><p class="kf-label">IT administration</p><h3>TechOps</h3><p>Subscription renewals, costs and password management.</p></div><div class="glass-mini"><strong>TechOps</strong><ul><li>Renewal dates</li><li>Owners</li><li>Costs</li></ul></div><span class="skc-shade"></span></article></li></ol></div></section>
 <section class="about" id="about"><h2>Behind the systems<span>.</span></h2><p>I’m Amit, a CCNA-certified IT systems specialist and software developer in Ludhiana. My work spans IT support at Bharat Financial Inclusion and systems and operations at Samvestor Marketing.</p></section>
 <footer id="contact"><a class="contact" href="mailto:martialamit5@gmail.com">Let’s talk <span>↗</span></a><div><a href="mailto:martialamit5@gmail.com">martialamit5@gmail.com</a><a href="https://github.com/martial-amit">GitHub ↗</a><a href="https://www.linkedin.com/in/martialamit">LinkedIn ↗</a></div></footer>
 <a class="whatsapp-chat" href="https://wa.me/919815446728?text=Hi%20Amit%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
@@ -1169,7 +1187,6 @@ body{margin:0;background:#f1eee6}html{scroll-behavior:smooth}.blob-cursor{width:
 // Works for every .kinetic-folio on the page.
 (() => {
   const STILL = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const FINE = matchMedia('(hover: hover) and (pointer: fine)');
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 
   // A damped spring sampled into a CSS linear() easing, so Web Animations get real overshoot and settle.
@@ -1304,7 +1321,7 @@ body{margin:0;background:#f1eee6}html{scroll-behavior:smooth}.blob-cursor{width:
       if (!z) { z = { el, items: [], px: 0, py: 0, active: false, wave: null }; zones.push(z); }
       glyphs.forEach(g => z.items.push({ g, c: g.parentNode, line, s: 1, vs: 0, k: 0, vk: 0, w: 0, vw: 0, x: 0, y: 0, size: 100 }));
     });
-    if (STILL || !FINE.matches) return;
+    if (STILL) return;
 
     const measure = z => {
       const r = z.el.getBoundingClientRect();
@@ -1358,16 +1375,25 @@ body{margin:0;background:#f1eee6}html{scroll-behavior:smooth}.blob-cursor{width:
 
     zones.forEach(z => {
       z.el.addEventListener('pointerenter', () => measure(z));
-      z.el.addEventListener('pointermove', e => {
+      const react = e => {
+        if (!e.isPrimary || (e.pointerType !== 'mouse' && !e.target.closest('.kf-name'))) return;
         const r = z.el.getBoundingClientRect();
         z.px = e.clientX - r.left;
         z.py = e.clientY - r.top;
         z.active = true;
         kick();
+      };
+      z.el.addEventListener('pointermove', react);
+      z.el.addEventListener('pointerdown', e => {
+        measure(z);
+        react(e);
       });
       const off = () => { z.active = false; kick(); };
       z.el.addEventListener('pointerleave', off);
       z.el.addEventListener('pointercancel', off);
+      z.el.addEventListener('pointerup', e => {
+        if (e.pointerType !== 'mouse') off();
+      });
     });
     addEventListener('resize', () => zones.forEach(measure));
 
@@ -1450,6 +1476,7 @@ setupAnchors(root); setupNav(root); setupKinetic(root); fitName(root); setupCloc
     const toggle = root.querySelector('.blb-toggle');
     const status = root.querySelector('.blb-sr');
     const title = stage.querySelector('.kf-name');
+    const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
 
     // unique ids so every copy has its own filter and seal path
     const n = ++count;
@@ -1548,7 +1575,7 @@ setupAnchors(root); setupNav(root); setupKinetic(root); fitName(root); setupCloc
       const t = now / 1000;
       frame++;
 
-      const auto = now - lastInput > IDLE_MS;
+      const auto = finePointer.matches && now - lastInput > IDLE_MS;
       if (auto) {
         // a slow figure-eight over the headline
         const { w, h } = size();
@@ -1621,16 +1648,21 @@ setupAnchors(root); setupNav(root); setupKinetic(root); fitName(root); setupCloc
       kick();
     }
 
+    let hideTouchBlob;
     stage.addEventListener('pointermove', e => {
-      if (!on) return;
+      if (!on || !e.isPrimary || (e.pointerType !== 'mouse' && !pressed)) return;
       const [x, y] = local(e);
       input(x, y, e.target);
     });
     stage.addEventListener('pointerdown', e => {
-      if (!on) return;
+      if (!on || !e.isPrimary) return;
+      if (e.pointerType !== 'mouse' && !e.target.closest('.kf-name')) return;
       const [x, y] = local(e);
-      // a touch jumps the blob straight to the finger
-      if (e.pointerType !== 'mouse' && !still) { lead.x += (x - lead.x) * .5; lead.y += (y - lead.y) * .5; }
+      if (e.pointerType !== 'mouse') {
+        clearTimeout(hideTouchBlob);
+        stage.classList.add('touch-blob');
+        [lead, ...sats].forEach(blob => Object.assign(blob, { x, y, vx: 0, vy: 0 }));
+      }
       pressed = true;
       input(x, y, e.target);
     });
@@ -1641,8 +1673,18 @@ setupAnchors(root); setupNav(root); setupKinetic(root); fitName(root); setupCloc
       lastInput = performance.now();
       kick();
     };
-    stage.addEventListener('pointerup', up);
-    stage.addEventListener('pointercancel', up);
+    stage.addEventListener('pointerup', e => {
+      if (!e.isPrimary) return;
+      up();
+      if (e.pointerType !== 'mouse') {
+        hideTouchBlob = setTimeout(() => stage.classList.remove('touch-blob'), 500);
+      }
+    });
+    stage.addEventListener('pointercancel', e => {
+      if (!e.isPrimary) return;
+      pressed = false;
+      stage.classList.remove('touch-blob');
+    });
     stage.addEventListener('pointerleave', e => {
       if (e.pointerType === 'mouse') lastInput = performance.now() - IDLE_MS + 900;   // drift again soon
       pressed = false;
@@ -1692,11 +1734,13 @@ setupAnchors(root); setupNav(root); setupKinetic(root); fitName(root); setupCloc
     if (still) renderStill(); else { render(0); kick(); }
   }
 
-  if (!still && matchMedia('(hover: hover) and (pointer: fine)').matches) document.querySelectorAll('.blob-cursor').forEach(setup);
+  if (!still) document.querySelectorAll('.blob-cursor').forEach(setup);
 })();
 </script><script>
 const hero = document.querySelector('.kf-hero');
-hero.addEventListener('pointermove', () => hero.classList.add('cursor-seen'), {once:true});
+hero.addEventListener('pointerover', event => {
+  if (event.pointerType === 'mouse') hero.classList.add('cursor-seen');
+});
 const deck = Array.from(document.querySelectorAll('.skc-item'));
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let pending = false;
