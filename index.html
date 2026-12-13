@@ -3502,6 +3502,24 @@ html:not(.js) .mailchip__copy {
     transition-delay: 0s !important;
     scroll-behavior: auto !important;
   }
+
+  /* Use an instant layout change instead of transitioning the grid and visibility. */
+  @media (max-width: 56.24em) {
+    .js .nav {
+      display: none;
+      transition: none !important;
+    }
+
+    .js .bar.is-open .nav {
+      display: block;
+      visibility: visible;
+    }
+
+    .js .nav__list li,
+    .js .nav__wa {
+      transition: none !important;
+    }
+  }
 }
 
 @media print {
@@ -4687,6 +4705,7 @@ var Motion=(()=>{var Me=Object.defineProperty;var Yt=Object.getOwnPropertyDescri
     const status = $('[data-toy-status]', toy);
     const max = Number(range.max);
     let demoFrame = 0;
+    let sliderUsed = false;
     let copyTimer = 0;
 
     const set = (value) => {
@@ -4704,7 +4723,7 @@ var Motion=(()=>{var Me=Object.defineProperty;var Yt=Object.getOwnPropertyDescri
 
     // Plays once when the card arrives: the kit rounds off and settles back, to show the control is live.
     const demo = () => {
-      if (!canAnimate() || demoFrame) return;
+      if (sliderUsed || !canAnimate() || demoFrame) return;
       const from = Number(range.value);
       const start = performance.now();
       const tick = (now) => {
@@ -4715,9 +4734,10 @@ var Motion=(()=>{var Me=Object.defineProperty;var Yt=Object.getOwnPropertyDescri
       demoFrame = requestAnimationFrame(tick);
     };
 
-    range.addEventListener('pointerdown', stopDemo);
-    range.addEventListener('keydown', stopDemo);
-    range.addEventListener('input', () => { stopDemo(); set(Number(range.value)); });
+    const takeControl = () => { sliderUsed = true; stopDemo(); };
+    range.addEventListener('pointerdown', takeControl);
+    range.addEventListener('keydown', takeControl);
+    range.addEventListener('input', () => { takeControl(); set(Number(range.value)); });
 
     copyButton.addEventListener('click', async () => {
       const css = 'border-radius: ' + range.value + 'px;';
