@@ -2272,45 +2272,6 @@ html:not(.js) .toy__controls {
 .tools__row dd {
   color: var(--fg-2);
 }
- 
-.case-study {
-  display: grid;
-  gap: clamp(1.25rem, 3vw, 2.5rem);
-  margin-block: 1.75rem 0;
-  padding: clamp(1.125rem, 3vw, 2rem);
-  border: 1px solid var(--line);
-  border-radius: var(--r-4);
-  background: #fff;
-}
-.case-study__title {
-  margin-block: 0.4rem 0.875rem;
-  font: 800 clamp(1.65rem, 3vw, 2.4rem) / 1.1 var(--font-display);
-}
-.case-study__facts { display: grid; gap: 0.75rem; margin: 0; }
-.case-study__facts dt { font-weight: 700; }
-.case-study__facts dd { margin: 0; color: var(--fg-2); }
-.case-study__example {
-  align-self: start; min-width: 0; margin: 0; padding: 0.875rem;
-  border-radius: 0.85rem; background: var(--cloud);
-}
-.case-study__example figcaption {
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-  gap: 0.375rem; color: var(--fg-2); font-size: 0.875rem; font-weight: 600;
-}
-.case-study__example figcaption span {
-  padding: 0.125rem 0.5rem; border: 1px solid var(--line); border-radius: 2rem;
-}
-.case-study__example ol {
-  display: grid; gap: 0.5rem; padding: 0; margin: 0.75rem 0 0; list-style: none;
-}
-.case-study__example li {
-  display: grid; gap: 0.15rem; padding: 0.625rem 0.75rem;
-  border-left: 0.2rem solid var(--blue); border-radius: 0.5rem; background: #fff;
-}
-.case-study__example li span { color: var(--fg-2); font-size: 0.875rem; }
-@media (min-width: 48em) {
-  .case-study { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
-}
 
 .tools__note {
   display: flex;
@@ -3831,25 +3792,6 @@ html:not(.js) .mailchip__copy {
               <dd>Subscription renewals, costs and password management.</dd>
             </div>
           </dl>
-          <article class="case-study" aria-labelledby="sales-crm-case-title">
-            <div>
-              <p class="proj__kind">Mini case study · Internal tool</p>
-              <h4 class="case-study__title" id="sales-crm-case-title">Sales CRM</h4>
-              <dl class="case-study__facts">
-                <div><dt>Problem</dt><dd>Sales teams need to see where each lead stands and what needs to happen next.</dd></div>
-                <div><dt>What I built</dt><dd>A CRM that brings the sales pipeline, team tasks, and internal chat into one workspace.</dd></div>
-                <div><dt>What teams can do</dt><dd>Check a lead’s stage, see who owns the next task, and discuss the follow-up without switching tools.</dd></div>
-              </dl>
-            </div>
-            <figure class="case-study__example">
-              <figcaption>Illustrative workflow <span>Sample data</span></figcaption>
-              <ol aria-label="Example lead stages">
-                <li><b>New enquiry</b><span>Capture what the lead needs</span></li>
-                <li><b>Follow-up due</b><span>Assign the next task</span></li>
-                <li><b>In discussion</b><span>Keep the team updated</span></li>
-              </ol>
-            </figure>
-          </article>
           <p class="tools__note" data-rise>
             <svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>
             Built for private company use, so names and screenshots are not shown.
